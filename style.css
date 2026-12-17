@@ -1,0 +1,146 @@
+@charset "UTF-8";
+
+/* ページ全体の背景色と文字の設定 */
+body {
+  background-color: #f4f9ff;
+  color: #333;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* 画像の最大幅設定 */
+img {
+  max-width: 100%;
+}
+
+/* 各要素の幅と中心寄せの設定 */
+header, main, footer {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ヘッダーの上部に余白を作る */
+header {
+  padding-top: 60px;
+}
+
+/* ロゴの横幅と下の余白を調整する */
+h1 {
+  width: 160px;
+  margin: 0 0 15px 0;
+}
+
+/* メイン画像の横幅と下の余白を調整 */
+.mainvisual {
+  width: 100%;
+  margin-bottom: 60px;
+}
+
+/* INDEXの背景色と内側・外側の余白を調整 */
+.index {
+  background-color: #fff;
+  padding: 30px 0;
+  margin-bottom: 60px;
+}
+
+/* INDEX内の見出しとリストの横幅・中央揃え */
+.index h2, .index ol {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* INDEXの見出しの文字サイズと下の余白 */
+.index h2 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* リスト項目同士の余白 */
+.index li {
+  margin-bottom: 20px;
+}
+
+/* DETAIL全体の横幅と中央揃え */
+.detail {
+  max-width: 600px;
+  margin: 0 auto;
+  margin-bottom: 100px;
+}
+
+/* DETAILの見出しの装飾 */
+.detail h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+/* 画像と書籍情報を横並びにする */
+.detail-content {
+  display: flex;
+}
+
+/* 書籍画像の横幅と右側の余白 */
+.detail-content img {
+  width: 270px;
+  margin-right: 60px;
+}
+
+/* 書籍情報の横幅 */
+.detail-text {
+  width: 270px;
+}
+
+/* 書籍タイトルの文字サイズと太さ、余白の調整 */
+.book-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* 説明リストの境界線と余白の調整 */
+.detail-text dl {
+  display: flex;
+  flex-wrap: wrap;
+  border-top: 1px solid #dedede;
+  border-bottom: 1px solid #dedede;
+  padding: 16px 0;
+  margin-bottom: 25px;
+}
+
+/* 説明リストの項目名の横幅 */
+.detail-text dt {
+  width: 25%;
+}
+
+/* 説明リストの内容の横幅と余白の調整 */
+.detail-text dd {
+  width: 75%;
+  margin: 0;
+}
+
+/* 書籍の紹介文の下に余白を作る */
+.book-description {
+  margin-bottom: 20px;
+}
+
+/* オンラインストアへのリンクの文字色 */
+.detail-text a {
+  color: #333;
+}
+
+/* リンクにカーソルを合わせたときの設定 */
+.detail-text a:hover {
+  opacity: 0.7;
+}
+
+/* フッターの横幅・文字サイズ・余白の調整 */
+footer {
+  max-width: 600px;
+  font-size: 10px;
+  padding-bottom: 15px;
+}
+
+/* フッター内のリンクの文字色 */
+footer a {
+  color: #333;
+}
